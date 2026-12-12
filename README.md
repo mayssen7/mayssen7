@@ -52,10 +52,6 @@ Développement d’applications web et mobiles :
 Projet chez **Enova Robotics** consacré à la supervision et au
 contrôle de robots solaires en temps réel.
 
-### Eventixpro
-
-Projet réalisé en collaboration avec Sofiene.
-
 ## Contact
 
 - **Portfolio :** https://portfolio-mayssen-production.up.railway.app/
